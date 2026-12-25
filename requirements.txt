@@ -1,0 +1,9 @@
+﻿mujoco
+casadi
+numpy
+scipy
+matplotlib
+pillow
+gymnasium
+stable-baselines3
+torch
